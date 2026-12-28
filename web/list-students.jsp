@@ -3,10 +3,11 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>StudentMVC - Student List</title>
+    <title>Afiqah Farhanah MVC - Student List</title>
 </head>
 <body>
     <h2>Student Records (MVC Pattern)</h2>
+    <p><a href="students?action=new">+ Add New Student</a></p>
     <table border="1" cellpadding="8" cellspacing="0">
         <thead>
             <tr>
